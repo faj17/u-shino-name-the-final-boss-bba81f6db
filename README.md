@@ -1,8 +1,8 @@
 # The Last Liturgy — Name the Final Boss
 
-[![Name the Final Boss](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d)
-[![Rank](https://make.fun/badge/faj17/u-shino-name-the-final-boss-bba81f6db/rank.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d)
-[![Reward](https://make.fun/badge/faj17/u-shino-name-the-final-boss-bba81f6db/reward.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d)
+[![make.fun · u-shino-name-the-final-boss-bba81f6d](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
+[![rank](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/faj17/u-shino-name-the-final-boss-bba81f6db/rank.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
+[![reward](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/faj17/u-shino-name-the-final-boss-bba81f6db/reward.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
 
 My entry for make.fun's **Name the Final Boss** is a single original boss name: "The Last Liturgy". A liturgy is a rite, and this is the last one — the final ceremony before the end. Spoken aloud it lands with ritual weight, it hints at a last encounter of enormous scale without explaining itself, and it is easy to remember days later. The name was chosen over plainer fantasy blends because "liturgy" is rare in boss names, so it reads fresh while still sounding like something a player would dread hearing announced before the final fight.
 
